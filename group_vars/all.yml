@@ -19,6 +19,7 @@ homebrew_casks:
   - 1password-cli
   - aerospace
   - android-studio
+  - antigravity-cli
   - claude-code
   - cmux
   - docker-desktop

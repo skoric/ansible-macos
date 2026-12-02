@@ -12,6 +12,7 @@ alias ansible-run='ANSIBLE_CONFIG="$HOME/Development/ansible-macos/ansible.cfg" 
 
 alias che='chezmoi'
 alias vim='nvim'
+alias claude-work='CLAUDE_CONFIG_DIR=~/.claude-work claude'
 
 # Load the GitHub SSH key from 1Password into the ssh-agent for 12 hours.
 # Asks for the 1Password password. The key is referenced by item ID, so renaming it in 1Password is fine.
