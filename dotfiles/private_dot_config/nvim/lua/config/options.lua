@@ -17,3 +17,5 @@ opt.splitbelow = true
 opt.scrolloff = 8
 
 opt.clipboard = "unnamedplus"
+
+opt.completeopt = "menu,menuone,noselect,popup"
