@@ -1,5 +1,5 @@
-# Read by cmux, which is built on Ghostty and takes its fonts, colours and terminal
-# behaviour from this file.
+# Read by Ghostty and by cmux, which is built on Ghostty and takes its fonts, colours
+# and terminal behaviour from this file.
 
 # Font: SF Mono, installed by the homebrew role
 font-family = SF Mono
