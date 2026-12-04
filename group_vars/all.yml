@@ -13,7 +13,7 @@ homebrew_formulae:
   - git
   - mise
   - neovim
-  - zellij
+  - tmux
 
 homebrew_casks:
   - 1password
@@ -22,12 +22,10 @@ homebrew_casks:
   - android-studio
   - antigravity-cli
   - claude-code
-  - cmux
   - docker-desktop
-  - firefox
   - font-new-york
   - font-sf-compact
   - font-sf-mono
   - font-sf-pro
   - ghostty
-  - obsidian
+  - google-chrome

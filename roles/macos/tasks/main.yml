@@ -68,14 +68,14 @@
 
 # What opens scripts and command-line programs double-clicked in Finder, and ssh:// links.
 # The first time, macOS shows a dialog asking to confirm; the task waits for the answer.
-- name: Make cmux the default terminal (macOS asks you to confirm)
+- name: Make Ghostty the default terminal (macOS asks you to confirm)
   ansible.builtin.command:
     argv:
       - osascript
       - -l
       - JavaScript
       - "{{ role_path }}/files/default-app.js"
-      - /Applications/cmux.app
+      - /Applications/Ghostty.app
       - "{{ item.kind }}"
       - "{{ item.value }}"
   loop:
@@ -88,14 +88,14 @@
   changed_when: macos_default_terminal.stdout == "changed"
 
 # The first time, macOS shows a dialog asking to confirm; the task waits for the answer.
-- name: Make Firefox the default browser (macOS asks you to confirm)
+- name: Make Google Chrome the default browser (macOS asks you to confirm)
   ansible.builtin.command:
     argv:
       - osascript
       - -l
       - JavaScript
       - "{{ role_path }}/files/default-app.js"
-      - /Applications/Firefox.app
+      - /Applications/Google Chrome.app
       - scheme
       - "{{ item }}"
   loop:
