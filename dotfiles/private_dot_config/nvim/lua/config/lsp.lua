@@ -9,13 +9,16 @@ vim.api.nvim_create_autocmd("LspAttach", {
     desc = "Enable LSP completion",
     callback = function(args)
         local client = vim.lsp.get_client_by_id(args.data.client_id)
-        if client:supports_method("textDocument/completion") then
-            -- Trigger on every keypress, not only on "." / "->" / "::"
-            local chars = {}
-            for i = 32, 126 do
-                table.insert(chars, string.char(i))
+        if client and client:supports_method("textDocument/completion") then
+            -- Trigger on identifier chars too, not only on server triggers like "." / "->" / "::"
+            local provider = client.server_capabilities.completionProvider
+            local chars = provider.triggerCharacters or {}
+            for c in ("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_"):gmatch(".") do
+                if not vim.list_contains(chars, c) then
+                    table.insert(chars, c)
+                end
             end
-            client.server_capabilities.completionProvider.triggerCharacters = chars
+            provider.triggerCharacters = chars
             vim.lsp.completion.enable(true, client.id, args.buf, { autotrigger = true })
         end
     end,
