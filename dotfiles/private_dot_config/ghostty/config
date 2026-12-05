@@ -2,8 +2,8 @@
 font-family = SF Mono
 font-size = 14
 
-# Colours: Dayfox, defined in themes/dayfox
-theme = dayfox
+# Colours: Catppuccin Mocha, defined in themes/catppuccin-mocha
+theme = catppuccin-mocha
 
 # Space between the text and the window edge
 window-padding-x = 10
