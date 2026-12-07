@@ -2,6 +2,9 @@
 font-family = SF Mono
 font-size = 14
 
+# Bolder glyphs so text stays crisp on the 1x external monitor (macOS only)
+font-thicken = true
+
 # Colours: Catppuccin Mocha, defined in themes/catppuccin-mocha
 theme = catppuccin-mocha
 
