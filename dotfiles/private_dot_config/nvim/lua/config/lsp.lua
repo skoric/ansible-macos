@@ -31,5 +31,8 @@ vim.api.nvim_create_autocmd("LspAttach", {
                 end,
             })
         end
+        if client and client:supports_method("textDocument/definition") then
+            vim.keymap.set("n", "<leader>b", vim.lsp.buf.definition, { buffer = args.buf, desc = "Go to definition" })
+        end
     end,
 })
