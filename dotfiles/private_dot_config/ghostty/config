@@ -5,8 +5,8 @@ font-size = 14
 # Bolder glyphs so text stays crisp on the 1x external monitor (macOS only)
 font-thicken = true
 
-# Colours: Catppuccin Mocha, defined in themes/catppuccin-mocha
-theme = catppuccin-mocha
+# Colours: Nord, built into Ghostty
+theme = Nord
 
 # Space between the text and the window edge
 window-padding-x = 10

@@ -1,0 +1,8 @@
+# Nord theme for tmux, loaded with `run` from tmux.conf (no plugin manager).
+# Pinned to a develop commit: the v0.3.0 tag uses options removed in tmux 2.9.
+# No depth: a shallow clone breaks the git module on later runs.
+- name: Install Nord for tmux
+  ansible.builtin.git:
+    repo: https://github.com/nordtheme/tmux.git
+    dest: "{{ ansible_facts.env.HOME }}/.config/tmux/plugins/nord"
+    version: f7b6da07ab55fe32ee5f7d62da56d8e5ac691a92  # develop, 2023-05-03
