@@ -22,5 +22,6 @@ map("i", "<CR>", function()
     if vim.fn.pumvisible() == 1 and vim.fn.complete_info({ "selected" }).selected ~= -1 then
         return "<C-y>"
     end
-    return "<CR>"
-end, { expr = true, desc = "Accept completion item" })
+    -- Not "<CR>": lets mini.pairs split a pair like {} onto separate lines
+    return MiniPairs.cr()
+end, { expr = true, desc = "Accept completion item or insert newline" })

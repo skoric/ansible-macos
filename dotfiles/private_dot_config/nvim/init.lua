@@ -1,5 +1,6 @@
 require("config.options")
 require("config.keymaps")
+require("config.pairs")
 require("config.autocmds")
 require("config.lsp")
 require("config.colorscheme")
